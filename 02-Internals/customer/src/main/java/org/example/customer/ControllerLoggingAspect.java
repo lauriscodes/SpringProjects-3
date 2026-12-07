@@ -10,10 +10,9 @@ import org.springframework.stereotype.Component;
 @Aspect
 @Component
 public class ControllerLoggingAspect {
-
     private static final Logger log = LoggerFactory.getLogger(ControllerLoggingAspect.class);
 
-    @Around("execution(* com.apress.crm.customer.CustomerController.*(..))")
+    @Around("execution(* org.example.customer.CustomerController.*(..))")
     public Object logExecutionTime(ProceedingJoinPoint joinPoint) throws Throwable {
         long start = System.currentTimeMillis();
 

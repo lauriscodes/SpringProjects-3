@@ -52,5 +52,4 @@ class ManagementApplicationTests {
                 .exchange()
                 .expectStatus().isNotFound();
     }
-
 }

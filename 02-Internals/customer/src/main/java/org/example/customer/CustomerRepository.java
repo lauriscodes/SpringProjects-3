@@ -9,9 +9,9 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Component
-public class CustomerRepository implements Repository<Customer, UUID>{
+public class CustomerRepository implements Repository<Customer, UUID> {
     private static final Logger log = LoggerFactory.getLogger(CustomerRepository.class);
-    Map<UUID,Customer> customers = new ConcurrentHashMap<>();
+    Map<UUID, Customer> customers = new ConcurrentHashMap<>();
 
     @Override
     public Customer save(Customer entity) {

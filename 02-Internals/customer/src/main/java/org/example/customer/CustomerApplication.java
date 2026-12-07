@@ -10,12 +10,10 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @ConfigurationPropertiesScan
 @EnableScheduling
 public class CustomerApplication {
-
-    public static void main(String[] args) {
+    static void main(String[] args) {
         new SpringApplicationBuilder(CustomerApplication.class)
                 .bannerMode(Banner.Mode.CONSOLE)
                 .logStartupInfo(true)
                 .run(args);
     }
-
 }

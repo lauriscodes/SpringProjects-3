@@ -1,6 +1,5 @@
 package org.example.customer;
 
-
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.resttestclient.autoconfigure.AutoConfigureRestTestClient;
@@ -28,7 +27,7 @@ class CustomerApplicationTests {
 
         // Create a new customer
         Customer customer = new Customer("New User", "new@example.com", "555-0199");
-
+ 
         restTestClient.post().uri("/api/v1/customers")
                 .contentType(MediaType.APPLICATION_JSON)
                 .body(customer)
@@ -47,4 +46,4 @@ class CustomerApplicationTests {
                 .expectBody(Customer[].class)
                 .value(customers -> assertThat(customers).hasSize(4));
     }
-} 
+}

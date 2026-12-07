@@ -14,8 +14,7 @@ public class CustomerController {
     private final Repository<Customer, UUID> repository;
     private final CrmProperties crmProperties;
     private final MessageSource messageSource;
-
-
+    
     public CustomerController(Repository<Customer, UUID> repository, CrmProperties crmProperties, MessageSource messageSource) {
         this.repository = repository;
         this.crmProperties = crmProperties;

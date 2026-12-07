@@ -1,5 +1,7 @@
 package org.example.customer;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 import java.util.UUID;
 
 public record Customer(UUID id,

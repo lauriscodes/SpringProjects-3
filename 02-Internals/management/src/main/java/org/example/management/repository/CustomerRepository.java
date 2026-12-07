@@ -16,7 +16,7 @@ public class CustomerRepository implements Repository<Customer, UUID> {
     public Customer save(Customer entity) {
         if (entity.customerId() == null) {
             UUID uuid = UUID.randomUUID();
-            entity = new Customer(uuid, entity.firtName(), entity.lastName(), entity.JobTitle(), entity.email(), entity.phone(), entity.Company());
+            entity = new Customer(uuid, entity.firstName(), entity.lastName(), entity.JobTitle(), entity.email(), entity.phone(), entity.Company());
         }
         this.customers.put(entity.customerId(), entity);
         return entity;
