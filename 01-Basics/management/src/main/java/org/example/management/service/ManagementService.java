@@ -30,7 +30,7 @@ public class ManagementService {
 
     public CustomerDetailsDTO createCustomerWithDetails(Customer customer, Company company, Adress address, Communication communication) {
         Company savedCompany = this.companyRepository.save(company);
-        Customer customerToSave = new Customer(null, customer.firtName(), customer.lastName(), customer.JobTitle(), customer.email(), customer.phone(), savedCompany.companyId());
+        Customer customerToSave = new Customer(null, customer.firstName(), customer.lastName(), customer.JobTitle(), customer.email(), customer.phone(), savedCompany.companyId());
         Customer savedCustomer = this.customerRepository.save(customerToSave);
         Adress addressToSave = new Adress(null, savedCustomer.customerId(), address.street(), address.city(), address.state(), address.zip());
         Adress savedAddress = this.addressRepository.save(addressToSave);

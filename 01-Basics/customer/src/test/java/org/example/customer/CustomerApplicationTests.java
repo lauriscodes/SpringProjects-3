@@ -1,6 +1,5 @@
 package org.example.customer;
 
-
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.resttestclient.autoconfigure.AutoConfigureRestTestClient;
@@ -47,4 +46,4 @@ class CustomerApplicationTests {
                 .expectBody(Customer[].class)
                 .value(customers -> assertThat(customers).hasSize(4));
     }
-} 
+}
